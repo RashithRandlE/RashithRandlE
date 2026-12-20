@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="660" viewBox="0 0 1080 660" role="img" aria-labelledby="card-title card-desc">
+  <title id="card-title">Rashith Randil S — terminal profile</title>
+  <desc id="card-desc">An ASCII portrait of Rashith next to a terminal-style card listing his operating system, languages, hobbies, contact details and GitHub stats.</desc>
+  <style>
+    .mono { font-family: "IBM Plex Mono", "SFMono-Regular", "Cascadia Mono", "DejaVu Sans Mono", Consolas, "Liberation Mono", Menlo, monospace; }
+    .ascii { font-size: 13px; font-weight: 500; fill: #d3dae1; white-space: pre; }
+    .term { font-size: 14.4px; font-weight: 400; fill: #c9d1d9; white-space: pre; }
+  </style>
+
+  <!-- card background -->
+  <rect x="1" y="1" width="1078" height="658" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- ASCII portrait -->
+  <text class="mono ascii" x="34" y="43" xml:space="preserve">
+    <tspan x="34" dy="0">.:..:::-=*###%@@@@#*+*++=---::.... .::.:+**+</tspan>
+    <tspan x="34" dy="16.5">...::---==**++**+-:....  ..:..:::..:..:-+*+=</tspan>
+    <tspan x="34" dy="16.5">--::::::--==--:                   .::=*+++==</tspan>
+    <tspan x="34" dy="16.5">....::.::...                       .:=====--</tspan>
+    <tspan x="34" dy="16.5">.   ......                             .-:::</tspan>
+    <tspan x="34" dy="16.5">:....::..                                 .:</tspan>
+    <tspan x="34" dy="16.5">.......                 ...:::.          ::.</tspan>
+    <tspan x="34" dy="16.5">  ..           .:-==+*##%%%%@@%#*-        .:</tspan>
+    <tspan x="34" dy="16.5">. ....       .-+##%%%%%@@@@@@@@@@@#:      .+</tspan>
+    <tspan x="34" dy="16.5">. .::       .=+*#%@@@@@@@@@@%%%%@@%*.     :=</tspan>
+    <tspan x="34" dy="16.5">           .-+*#%%%@@@@@@%*=-=**##%%+     .=</tspan>
+    <tspan x="34" dy="16.5">           .-=--:::=*#@@%*=-=+**+*#%@=     -</tspan>
+    <tspan x="34" dy="16.5">  ....     .:-=+**=::-#@%*=-=..-=*#%@@.</tspan>
+    <tspan x="34" dy="16.5">  .:---    .--....-+-+%@@@@@%%%@@@@@@@+ ..</tspan>
+    <tspan x="34" dy="16.5">    ..:.   -=---+*#####@%**%@@@@@@@@@@*.@%.</tspan>
+    <tspan x="34" dy="16.5">      .:   -*#@@@@@%+:.=+==+%@@@@@@@@@+*%@*-</tspan>
+    <tspan x="34" dy="16.5">       .:. :*#%%%%%%*--+**#####*#%%%%%=#@@+:</tspan>
+    <tspan x="34" dy="16.5">          ---+*****==-=++*##*=--+%%##%=#@=.:</tspan>
+    <tspan x="34" dy="16.5">          .+:==++=--.:=+#*#*#%%%%%*#*+....-=</tspan>
+    <tspan x="34" dy="16.5">       ....++.:=-=++**+=-:-*%@@%#*+*=.   :::</tspan>
+    <tspan x="34" dy="16.5">       :----=: ::::-+*#%%%@@@@%*-::. .-   .</tspan>
+    <tspan x="34" dy="16.5">     .....::..      .-=+*#*+=-..    .+*</tspan>
+    <tspan x="34" dy="16.5">   ....    .:....                  .+##. -=:</tspan>
+    <tspan x="34" dy="16.5">         ...:: ...              .:=*##%-  ##</tspan>
+    <tspan x="34" dy="16.5">              -: -:.      ..:-=+**##%%%+  *%</tspan>
+    <tspan x="34" dy="16.5">            .-*- .--::.:-=+*##*###%%%%#= :##</tspan>
+    <tspan x="34" dy="16.5">        .-=+**+=. -=+=----=+***##%%%%#*: +##</tspan>
+    <tspan x="34" dy="16.5">    .-+#*+++=+++=. -+*+===++**##%%%#**=.-###</tspan>
+    <tspan x="34" dy="16.5">:-=*###*=====+++==..-=++++**#######**+::*###</tspan>
+    <tspan x="34" dy="16.5">###***+=+==+==+++++.:-++++***#####**+===*%##</tspan>
+    <tspan x="34" dy="16.5">+*++++==+==++++:  =+-==+****#####*+++=:  :*%</tspan>
+    <tspan x="34" dy="16.5">++++++====+++=.    :=++*####%%%##**==.     -</tspan>
+    <tspan x="34" dy="16.5">=====+=----:.        .-+%@%@@%%%#*-:. . ..</tspan>
+    <tspan x="34" dy="16.5">========---:::--:.:.    .=@@%%%#=:.:.:::--::</tspan>
+    <tspan x="34" dy="16.5">==--=+====--------.-:.... :#%%#-::-::--==--=</tspan>
+    <tspan x="34" dy="16.5">==---====-------=-:.--::   :**-:.--------:--</tspan>
+  </text>
+
+  <!-- terminal panel -->
+  <rect x="408" y="26" width="648" height="608" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1.5"/>
+  <text class="mono term" x="426" y="55.0" xml:space="preserve">
+<tspan fill="#f0f6fc" font-weight="500">rashith@github</tspan>
+<tspan fill="#8b949e"> --------------------------------------------</tspan>
+</text>
+  <text class="mono term" x="426" y="78.2" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">OS:</tspan>
+<tspan fill="#8b949e">..............................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#c9d1d9">Windows 11, Linux, Android</tspan>
+</text>
+  <text class="mono term" x="426" y="101.4" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Uptime:</tspan>
+<tspan fill="#8b949e">..........................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#c9d1d9">Always learning, always building</tspan>
+</text>
+  <text class="mono term" x="426" y="124.6" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Host:</tspan>
+<tspan fill="#8b949e">............................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#c9d1d9">Independent Developer</tspan>
+</text>
+  <text class="mono term" x="426" y="147.8" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Kernel:</tspan>
+<tspan fill="#8b949e">..........................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#c9d1d9">Software Developer</tspan>
+</text>
+  <text class="mono term" x="426" y="171.0" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">IDE:</tspan>
+<tspan fill="#8b949e">.............................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#c9d1d9">VS Code, Android Studio, IntelliJ</tspan>
+</text>
+  <text class="mono term" x="426" y="217.4" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Languages.Programming:</tspan>
+<tspan fill="#8b949e">...........</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#c9d1d9">Python, Java, Dart, JavaScript</tspan>
+</text>
+  <text class="mono term" x="426" y="240.6" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Languages.Computer:</tspan>
+<tspan fill="#8b949e">..............</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#c9d1d9">C++, HTML, CSS, SQL, Bash, YAML</tspan>
+</text>
+  <text class="mono term" x="426" y="263.8" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Languages.Real:</tspan>
+<tspan fill="#8b949e">..................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#c9d1d9">English, Sinhala</tspan>
+</text>
+  <text class="mono term" x="426" y="310.2" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Hobbies.Software:</tspan>
+<tspan fill="#8b949e">................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#c9d1d9">Open Source, Self-Hosting, Apps</tspan>
+</text>
+  <text class="mono term" x="426" y="333.4" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Hobbies.Hardware:</tspan>
+<tspan fill="#8b949e">................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#c9d1d9">Linux, PC Building, Tinkering</tspan>
+</text>
+  <text class="mono term" x="426" y="379.8" xml:space="preserve">
+<tspan fill="#f0f6fc" font-weight="500">─ Contact </tspan>
+<tspan fill="#8b949e">──────────────────────────────────────────────────────</tspan>
+</text>
+  <text class="mono term" x="426" y="403.0" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Email.Personal:</tspan>
+<tspan fill="#8b949e">..................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#79c0ff">rashith.randil.dev@gmail.com</tspan>
+</text>
+  <text class="mono term" x="426" y="426.2" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">GitHub:</tspan>
+<tspan fill="#8b949e">..........................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#79c0ff">github.com/RashithRandlE</tspan>
+</text>
+  <text class="mono term" x="426" y="449.4" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Focus:</tspan>
+<tspan fill="#8b949e">...........................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#79c0ff">Open Source &amp; Self-Hosted Apps</tspan>
+</text>
+  <text class="mono term" x="426" y="472.6" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Status:</tspan>
+<tspan fill="#8b949e">..........................</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#79c0ff">Open to collaborate</tspan>
+</text>
+  <text class="mono term" x="426" y="519.0" xml:space="preserve">
+<tspan fill="#f0f6fc" font-weight="500">─ GitHub Stats </tspan>
+<tspan fill="#8b949e">─────────────────────────────────────────────────</tspan>
+</text>
+  <text class="mono term" x="426" y="542.2" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Repos:</tspan>
+<tspan fill="#f0f6fc" font-weight="500"> 11 </tspan>
+<tspan fill="#56d364" font-weight="500">(Contributed: 7)</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#8b949e">|</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#ffa657" font-weight="500">Stars:</tspan>
+<tspan fill="#f0f6fc" font-weight="500"> 4</tspan>
+</text>
+  <text class="mono term" x="426" y="565.4" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Commits:</tspan>
+<tspan fill="#f0f6fc" font-weight="500"> 35 </tspan>
+<tspan fill="#8b949e">|</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#ffa657" font-weight="500">Followers:</tspan>
+<tspan fill="#f0f6fc" font-weight="500"> 2</tspan>
+</text>
+  <text class="mono term" x="426" y="588.6" xml:space="preserve">
+<tspan fill="#ffa657" font-weight="500">Lines of Code on GitHub:</tspan>
+<tspan fill="#c9d1d9"> </tspan>
+<tspan fill="#56d364" font-weight="500">138,286</tspan>
+</text>
+</svg>
